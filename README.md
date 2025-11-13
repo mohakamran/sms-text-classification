@@ -40,7 +40,7 @@ You have two options to run this notebook:
 3. Run all cells sequentially  
 
 ### **Option 2 — Locally**
-1. Make sure Python 3.x is installed  
+1. Make sure Python 3 is installed  
 2. Install required libraries:  
    ```bash
    pip install pandas numpy scikit-learn matplotlib
